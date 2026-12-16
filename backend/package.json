@@ -1,0 +1,25 @@
+{
+  "name": "zanbas-backend",
+  "version": "1.0.0",
+  "description": "ZANBAS e-commerce backend (Express + MongoDB/Mongoose) - Web Programming Project Phase 2",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

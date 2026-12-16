@@ -1,0 +1,135 @@
+
+const products = [
+    {
+        productId: "wireless-headphones",
+        name: "Wireless Headphones",
+        description: "Over-ear wireless headphones with deep bass, crisp highs and soft cushions. Up to 30 hours of playback.",
+        price: 89,
+        category: "electronics",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",
+        rating: 5,
+        reviews: 48,
+        tag: "BESTSELLER",
+        stock: 15
+    },
+    {
+        productId: "classic-wrist-watch",
+        name: "Classic Wrist Watch",
+        description: "A timeless analogue watch with a polished case and a genuine leather strap.",
+        price: 120,
+        category: "watches",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",
+        rating: 5,
+        reviews: 32,
+        tag: "NEW",
+        stock: 12
+    },
+    {
+        productId: "sport-sneakers",
+        name: "Sport Sneakers",
+        description: "Lightweight sneakers with a cushioned sole and breathable upper.",
+        price: 75,
+        category: "shoes",
+        brand: "Nike",
+        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700",
+        rating: 5,
+        reviews: 56,
+        tag: "POPULAR",
+        stock: 20
+    },
+    {
+        productId: "modern-accent-chair",
+        name: "Modern Accent Chair",
+        description: "A cosy cream accent chair with matching ottoman and wooden frame.",
+        price: 210,
+        category: "home-living",
+        brand: "Other",
+        image: "images/modern-accent-chair.jpg",
+        rating: 4,
+        reviews: 21,
+        tag: "",
+        stock: 8
+    },
+    {
+        productId: "modern-smartphone",
+        name: "Modern Smartphone",
+        description: "A fast smartphone with a vivid display, sharp camera and all-day battery.",
+        price: 699,
+        category: "electronics",
+        brand: "Samsung",
+        image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=700",
+        rating: 5,
+        reviews: 64,
+        tag: "",
+        stock: 10
+    },
+    {
+        productId: "minimalist-watch",
+        name: "Minimalist Watch",
+        description: "A slim minimalist watch with a clean dial and comfortable band.",
+        price: 95,
+        category: "watches",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700",
+        rating: 4,
+        reviews: 19,
+        tag: "",
+        stock: 14
+    },
+    {
+        productId: "everyday-sneakers",
+        name: "Everyday Sneakers",
+        description: "Black everyday sneakers with a flexible sole and modern look.",
+        price: 68,
+        category: "shoes",
+        brand: "Adidas",
+        image: "images/black-sneaker.jpg",
+        rating: 4,
+        reviews: 27,
+        tag: "",
+        stock: 18
+    },
+    {
+        productId: "living-room-decor",
+        name: "Living Room Decor",
+        description: "A modern decor set with neutral colours for your living room.",
+        price: 145,
+        category: "home-living",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700",
+        rating: 5,
+        reviews: 15,
+        tag: "",
+        stock: 9
+    },
+    {
+        productId: "wireless-keyboard",
+        name: "Wireless Keyboard",
+        description: "A comfortable wireless keyboard for everyday work and productivity.",
+        price: 55,
+        category: "electronics",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=700",
+        rating: 4,
+        reviews: 12,
+        tag: "NEW",
+        stock: 16
+    },
+    {
+        productId: "casual-backpack",
+        name: "Casual Backpack",
+        description: "A stylish everyday backpack with spacious compartments and comfortable straps.",
+        price: 60,
+        category: "home-living",
+        brand: "Other",
+        image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700",
+        rating: 5,
+        reviews: 18,
+        tag: "POPULAR",
+        stock: 11
+    }
+];
+
+module.exports = products;
